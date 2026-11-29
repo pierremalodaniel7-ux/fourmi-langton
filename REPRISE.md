@@ -7,9 +7,16 @@ pas complet réutilisable (R-616/617), écran 2×2 et 4×4 (R-707, R-711), écra
 
 | # | Objectif ouvert | Branche | Où ça en est | Prochaine action |
 |---|---|---|---|---|
-| 1 | Enchaîner N pas, taille linéaire (8 bits) | claude/t1-deux-pas | greffe = ×4 par pas (R-621) ; copie + routage linéaire pour h0 seul (R-622/623) ; h1'' 2 pas VÉRIFIÉ 256/256 (C) + 16/16 hx (R-624, 28/11) | étendre copie + routage aux 8 bits |
-| 2 | Deux pas de suite à l'écran | claude/t4-ecran-fourmi | 1 pas OK (R-715) ; boucles longues (R-720), port de lecture (R-722) ; démo 2 pas R-723 : calcul de nuit raté (numpy absent), relancé 29/11 (r723_ecran2b) | lire calculs/resultats/r723_ecran2b/resume.txt |
-| 3 | Un calcul dans une machine qui tourne seule | claude/t2-boucle-calcul (PR n°16) | règle de compensation R-514 ; porte d'un seul côté jamais absorbée (R-519) ; diviseur par 2 causal R-521 ; horloge qui ralentit, vaisseaux porteurs de bit (R-522) | porte symétrique autour de l'horloge : balayage pas encore écrit (choisir le bit d'entrée : objet X0 / X1 de tbascule ?) ; data/t2 se régénère en ≈ 6 min (tbascule.py 1, 2, tb_filtre.py) |
+| 1 | Enchaîner N pas, taille linéaire (8 bits) | claude/t1-deux-pas | greffe = ×4 par pas (R-621) ; copie + routage linéaire pour h0 seul (R-622/623) ; h1'' 2 pas VÉRIFIÉ 256/256 (C) + 16/16 hx (R-624, 28/11) | écrire chain8 : étendre chainN.py (sous-systèmes h0, pos, 7) au bit h1 = arbre h1'' (init_h1.py, chain_h1b), puis calculs B (arbre en H) et C (recuit) — pas lancés le 29/11 |
+| 2 | Deux pas de suite à l'écran | claude/fusion-29-11 | FAIT : R-723 VÉRIFIÉ, 2 pas à l'écran, 256/256 justes et propres (hx + C), 29/11 | — |
+| 3 | Un calcul dans une machine qui tourne seule | claude/lecture-30-11 | porte qui lit un bit VÉRIFIÉE (R-525) : 91 028 portes X0/X1, périodes ≠, 12 fourmis min | brancher la sortie d'une porte (période X0 ≠ X1) sur une 2e porte / un pixel : la machine change d'état selon le bit |
 | 4 | Reboucler le pas (fourmi dans fourmi qui tourne) | — | dépend de 1, 2, 3 | version A : constants qui arrivent de loin en file |
 
 Calculs longs : `calculs/LISEZMOI.md` (GitHub Actions). Journal : `journal.md` (grep « R-6 », « R-5 », « R-7 »).
+
+Inventaire 28/11 (préparation, rien d'autre lancé) — utilité / coût d'écriture :
+- LANCÉS : porte X0/X1 (obj. 3, utile, script = t2_sym2.py BIT=both) ; diviseur par 4 en cascade (R-522 + 2e couche, BASE=, cherche P = 2 016).
+- À FINIR : copie + routage 8 bits (chainN.py 'pos' / '7', descente sur $NPROC graines) : options à revoir (FDT trop grand ? garder REAL=1).
+- ÉCARTÉ : compteur R-507 sur l'écran R-707 : les horloges n'émettent aucun vaisseau (R-521/522), rien pour piloter le démux ; R-507 a déjà ses 2 pixels.
+- Base : calcul.yml installe numpy/matplotlib/pillow et met une croix rouge si un FINI a code ≠ 0 (après enregistrement).
+- Outils : calculs/run_t2.py + commun_t2.sh (régénère data/t2) ; outils_r.lot utilise $NPROC.

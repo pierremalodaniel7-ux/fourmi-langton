@@ -1,0 +1,20 @@
+VERDICT : OK — portes X0/X1 distinctes vérifiées (fourmi_r CYCLE + tour hx exact, périodes ≠) : 91028 / 1019 candidats ; min fourmis 12 ; 294 min
+étape : fin ; fourmi_r CYCLE confirmés 2165558 ; tours hx exacts 91028
+élargissement : variantes essayées 2861620, portes nouvelles (orbites distinctes) 90724, dont plus simples (moins de fourmis) 0 ; doublons d'orbite 2074530
+paires de périodes (X0, X1) : 492/924×89820, 492/3684×186, 492/3732×156, 492/936×90, 492/4260×88, 492/1836×50, 492/1788×49, 492/4620×42, 492/4116×32, 3540/3396×31, 1956/1884×29, 1956/924×22
+fourmis par porte : 12:91028
+  12 fourmis  12 cases  P 1032 / 996  diff départ 24 cases 12 fourmis  visitées ≠ 15  R-523
+  12 fourmis  15 cases  P 1008 / 996  diff départ 15 cases 12 fourmis  visitées ≠ 9  R-523
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 22 cases 12 fourmis  visitées ≠ 36  R-523 > décalage -1,-3
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 22 cases 12 fourmis  visitées ≠ 27  R-523 > décalage -1,3
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 18 cases 12 fourmis  visitées ≠ 24  R-523 > décalage -1,-2
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 18 cases 12 fourmis  visitées ≠ 24  R-523 > décalage -1,0
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 18 cases 12 fourmis  visitées ≠ 12  R-523 > décalage -1,1
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 18 cases 12 fourmis  visitées ≠ 15  R-523 > décalage -1,3
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 16 cases 12 fourmis  visitées ≠ 36  R-523 > décalage -1,-3
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 16 cases 12 fourmis  visitées ≠ 36  R-523 > décalage -1,-1
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 16 cases 12 fourmis  visitées ≠ 24  R-523 > décalage -1,0
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 16 cases 12 fourmis  visitées ≠ 27  R-523 > décalage -1,2
+  12 fourmis  15 cases  P 2076 / 2004  diff départ 50 cases 24 fourmis  visitées ≠ 321  R-523
+  12 fourmis  15 cases  P 3252 / 3180  diff départ 18 cases 8 fourmis  visitées ≠ 12  R-523
+  12 fourmis  15 cases  P 3324 / 3180  diff départ 18 cases 8 fourmis  visitées ≠ 18  R-523 > décalage 0,2
