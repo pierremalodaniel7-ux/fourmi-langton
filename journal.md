@@ -1846,3 +1846,15 @@ Contrôle : sans sonde, SET0 au bon retard donne bien R'. ⇒ une lecture « OFF
 lisibles mais destructives) ; translation v entière quelconque ; sortie en aval du démux. Pour les 20 meilleurs placements de R-706
 (dont celui de R-707) : 0 solution (les 4 équations de voie ne sont jamais compatibles). Contrôle du solveur : retrouve le port
 d'écriture A (v = 0). ⇒ il faut choisir l'écran ET le port de lecture ensemble (OUVERT, à suivre).
+
+## R-723 Deux pas de suite à l'écran 2×2 (2 pas + effacements + 8 ports de lecture) : 256/256 justes et propres — VÉRIFIÉ (2 moteurs, temps fini) (29/11)
+Calcul GitHub r723_ecran2b (2 076 s) : moteur C à tC = 397 574 : 256/256 justes et propres, 256 empreintes distinctes ;
+hx.py aux 4 lectures tA, tA2, tB, tC : 256/256 justes et propres. Source : calculs/resultats/r723_ecran2b/resume.txt
+(détail : recherche/regles/s4_ecran/journal.md R-723). Objectif 2 de REPRISE fait.
+
+## R-523 Porte autour de l'horloge, bit d'entrée = objet X0 / X1 de tbascule : 1 019 poses à 2 CYCLE de périodes différentes — OBSERVÉ (candidats) (29/11)
+Calcul GitHub t2_porte_x0x1 (337 s) : passe exacte 3 poses, passe avec retard 1 016 poses dont le CYCLE diffère selon le bit
+(+ 61 849 poses à un seul CYCLE). Candidats à vérifier (CYCLE exact fourmi_r + tour hx par bit) : calculs/resultats/t2_porte_x0x1/cycles_porte_*.json.
+
+## R-524 Diviseur par 4 (période 4·504 = 2 016) : 0/120 passes — OBSERVÉ négatif (petit espace) (29/11)
+Calcul GitHub t2_div4 (230 s, code 3) : 120 passes (retards de base), aucune machine de période 2 016. Espace balayé petit : ne conclut rien au-delà.
