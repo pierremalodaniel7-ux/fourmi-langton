@@ -7,7 +7,7 @@ pas complet réutilisable (R-616/617), écran 2×2 et 4×4 (R-707, R-711), écra
 
 | # | Objectif ouvert | Branche | Où ça en est | Prochaine action |
 |---|---|---|---|---|
-| 1 | Enchaîner N pas, taille linéaire (8 bits) | claude/t1-deux-pas | greffe = ×4 par pas (R-621) ; copie + routage linéaire pour h0 seul (R-622/623) ; h1'' 2 pas VÉRIFIÉ 256/256 (C) + 16/16 hx (R-624, 28/11) | chain8_h (calc-29-11-b) et chain8_alea (calc-29-11-c) lancés 29/11 : lire leurs resume.txt |
+| 1 | Enchaîner N pas, taille linéaire (8 bits) | claude/t1-deux-pas | greffe = ×4 par pas (R-621) ; copie + routage linéaire pour h0 seul (R-622/623) ; h1'' 2 pas VÉRIFIÉ 256/256 (C) + 16/16 hx (R-624, 28/11) | écrire chain8 : étendre chainN.py (sous-systèmes h0, pos, 7) au bit h1 = arbre h1'' (init_h1.py, chain_h1b), puis calculs B (arbre en H) et C (recuit) — pas lancés le 29/11 |
 | 2 | Deux pas de suite à l'écran | claude/fusion-29-11 | FAIT : R-723 VÉRIFIÉ, 2 pas à l'écran, 256/256 justes et propres (hx + C), 29/11 | — |
 | 3 | Un calcul dans une machine qui tourne seule | claude/calc-29-11-a | porte X0/X1 : 1 019 candidats à 2 CYCLE (R-523) ; diviseur par 4 : 0/120 (R-524) | vérifier les candidats : calculs/resultats/t2_porte_verif/resume.txt (branche calc-29-11-a) |
 | 4 | Reboucler le pas (fourmi dans fourmi qui tourne) | — | dépend de 1, 2, 3 | version A : constants qui arrivent de loin en file |
