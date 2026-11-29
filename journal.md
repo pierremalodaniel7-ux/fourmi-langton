@@ -1858,3 +1858,10 @@ Calcul GitHub t2_porte_x0x1 (337 s) : passe exacte 3 poses, passe avec retard 1 
 
 ## R-524 Diviseur par 4 (période 4·504 = 2 016) : 0/120 passes — OBSERVÉ négatif (petit espace) (29/11)
 Calcul GitHub t2_div4 (230 s, code 3) : 120 passes (retards de base), aucune machine de période 2 016. Espace balayé petit : ne conclut rien au-delà.
+
+## R-525 Portes X0/X1 autour de l'horloge (R-523) : 91 028 portes distinctes VÉRIFIÉES (2 moteurs : CYCLE fourmi_r + tour hx exact), toutes à 12 fourmis — VÉRIFIÉ (30/11)
+Calcul GitHub t2_porte_verif (18 202 s, code 0) : 1 019 candidats + élargissement (2 861 620 variantes : décalages ±3, retards ±12,
+retraits) → 90 724 orbites nouvelles, 2 074 530 doublons d'orbite. Aucune porte à moins de 12 fourmis (retraits : 0).
+Paires dominantes (X0, X1) : 492/924 (89 820), 492/3684, 492/3732 ; les plus simples : 12 fourmis 12 cases P 1032/996, 15 cases P 1008/996.
+CYCLE = périodique pour toujours (réversibilité). Source : calculs/resultats/t2_porte_verif/resume.txt, portes_top20.json.
+Calculs chain8_h (B) et chain8_alea (C) : jamais poussés le 29/11 (pas de FINI, rien lancé).
