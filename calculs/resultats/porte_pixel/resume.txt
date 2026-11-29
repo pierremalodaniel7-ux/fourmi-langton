@@ -1,0 +1,23 @@
+VERDICT : OK — machines porte + pixel, CYCLE exact aux 2 moteurs, pixel ≠ selon le bit : 597 (dont 233 « fortes » : pixel immobile pour un bit) ; 315 min
+étape : fin ; passes 4 ; poses (paires X0/X1) 65724 ; deux CYCLE 28159 ; tours hx exacts 28159
+fourmis : 14:597
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 120 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 120 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 120 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 80 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 80 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 80 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 80 D 0
+  FORT 14 fourmis P 1764/12684  pixel X0 (588, 0.17)  X1 (0, 1.0)  porte 1764/1812 LEAD 120 D 0
+  FORT 14 fourmis P 1764/12684  pixel X0 (588, 0.17)  X1 (0, 1.0)  porte 1764/1812 LEAD 120 D 0
+  FORT 14 fourmis P 1764/12684  pixel X0 (588, 0.17)  X1 (0, 1.0)  porte 1764/1812 LEAD 120 D 0
+  FORT 14 fourmis P 1764/12684  pixel X0 (588, 0.83)  X1 (0, 0.0)  porte 1764/1812 LEAD 120 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 120 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 120 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 120 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 120 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 120 D 0
+  FORT 14 fourmis P 22764/22260  pixel X0 (0, 1.0)  X1 (7420, 0.83)  porte 3252/3180 LEAD 120 D 0
+  FORT 14 fourmis P 1764/12684  pixel X0 (0, 0.0)  X1 (8088, 0.47)  porte 1764/1812 LEAD 30 D 0
+  FORT 14 fourmis P 1764/12684  pixel X0 (0, 0.0)  X1 (8088, 0.47)  porte 1764/1812 LEAD 30 D 0
+  FORT 14 fourmis P 12684/1764  pixel X0 (4026, 0.55)  X1 (0, 0.0)  porte 1812/1764 LEAD 30 D 0
