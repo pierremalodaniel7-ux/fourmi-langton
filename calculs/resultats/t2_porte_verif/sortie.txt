@@ -1,0 +1,53 @@
+{'AUTOROUTES': 44156, 'CYCLE': 772} objets distincts (p ≤ 200, boîte ≤ 5) : 508
+tirs : 813600
+40000 {'propre': 31533, 'pas 1 vaisseau': 5823, 'vaisseau mauvais': 2644}
+80000 {'propre': 60700, 'pas 1 vaisseau': 12394, 'vaisseau mauvais': 6906}
+120000 {'propre': 90353, 'pas 1 vaisseau': 19186, 'vaisseau mauvais': 10461}
+160000 {'propre': 119487, 'pas 1 vaisseau': 26571, 'vaisseau mauvais': 13942}
+200000 {'propre': 147962, 'pas 1 vaisseau': 33868, 'vaisseau mauvais': 18170}
+240000 {'propre': 177944, 'pas 1 vaisseau': 39972, 'vaisseau mauvais': 22084}
+280000 {'propre': 208399, 'pas 1 vaisseau': 46586, 'vaisseau mauvais': 25015}
+320000 {'propre': 237107, 'pas 1 vaisseau': 54462, 'vaisseau mauvais': 28431}
+360000 {'propre': 266130, 'pas 1 vaisseau': 61638, 'vaisseau mauvais': 32232}
+400000 {'propre': 294083, 'pas 1 vaisseau': 69925, 'vaisseau mauvais': 35992}
+440000 {'propre': 321770, 'pas 1 vaisseau': 77151, 'vaisseau mauvais': 41079}
+480000 {'propre': 349202, 'pas 1 vaisseau': 85346, 'vaisseau mauvais': 45452}
+520000 {'propre': 380786, 'pas 1 vaisseau': 90897, 'vaisseau mauvais': 48317}
+560000 {'propre': 411057, 'pas 1 vaisseau': 96442, 'vaisseau mauvais': 52501}
+600000 {'propre': 441393, 'pas 1 vaisseau': 102773, 'vaisseau mauvais': 55834}
+640000 {'propre': 471762, 'pas 1 vaisseau': 108853, 'vaisseau mauvais': 59385}
+680000 {'propre': 503502, 'pas 1 vaisseau': 115148, 'vaisseau mauvais': 61350}
+720000 {'propre': 532849, 'pas 1 vaisseau': 122322, 'vaisseau mauvais': 64829}
+760000 {'propre': 560813, 'pas 1 vaisseau': 130421, 'vaisseau mauvais': 68766}
+800000 {'propre': 589869, 'pas 1 vaisseau': 136650, 'vaisseau mauvais': 73481}
+840000 {'propre': 599832, 'pas 1 vaisseau': 139041, 'vaisseau mauvais': 74727}
+conversions propres : 599832 dont X1 oscillateur : 599832
+{'sans effet': 544896, 'X1 ≠ X0 / retard': 48560, 'X1 ≠ X0 / voie': 6112, 'X0 déphasé / exact': 32, 'X1 ≠ X0 / exact': 232}
+PAIRES [((504, 1008), 60), ((504, 504), 54), ((1071, 1071), 18), ((771, 780), 9), ((777, 786), 9), ((819, 828), 9), ((825, 834), 9), ((414, 2070), 6), ((522, 1071), 3), ((540, 540), 3), ((414, 2829), 3), ((414, 828), 3), ((462, 3201), 3)]
+LECTURE poses 57408 deux CYCLE de périodes différentes 3 un seul CYCLE 183
+LECTURE exemples [(47452, {'obj1': 2829, 'obj': 828}), (47457, {'obj1': 2829, 'obj': 828}), (47462, {'obj1': 2829, 'obj': 828})]
+PAIRES [((588, 2340), 1794), ((843, 1884), 1746), ((540, 2148), 1689), ((873, 1692), 1575), ((873, 1764), 1566), ((795, 1788), 1566), ((837, 936), 1476), ((492, 1956), 1431), ((831, 3180), 1350), ((879, 3516), 1269), ((885, 984), 1215), ((831, 3324), 1170), ((879, 3372), 1170), ((501, 3780), 1125), ((789, 852), 1062), ((492, 1884), 1050), ((540, 2076), 1011), ((504, 996), 990), ((891, 1836), 981), ((549, 4164), 936)]
+LECTURE poses 263946 deux CYCLE de périodes différentes 1016 un seul CYCLE 61666
+LECTURE exemples [(102, {'obj1': 780, 'obj': 3084}), (213, {'obj1': 780, 'obj': 3084}), (324, {'obj1': 780, 'obj': 3084}), (435, {'obj1': 780, 'obj': 3084}), (546, {'obj1': 780, 'obj': 3084}), (657, {'obj1': 780, 'obj': 3084}), (768, {'obj1': 780, 'obj': 3084}), (879, {'obj1': 780, 'obj': 3084}), (990, {'obj1': 780, 'obj': 3084}), (999, {'obj1': 780, 'obj': 1572})]
+vérifiés 304 sur 1019
+VERDICT : OK — portes X0/X1 distinctes vérifiées (fourmi_r CYCLE + tour hx exact, périodes ≠) : 91028 / 1019 candidats ; min fourmis 12 ; 294 min
+étape : fin ; fourmi_r CYCLE confirmés 2165558 ; tours hx exacts 91028
+élargissement : variantes essayées 2861620, portes nouvelles (orbites distinctes) 90724, dont plus simples (moins de fourmis) 0 ; doublons d'orbite 2074530
+paires de périodes (X0, X1) : 492/924×89820, 492/3684×186, 492/3732×156, 492/936×90, 492/4260×88, 492/1836×50, 492/1788×49, 492/4620×42, 492/4116×32, 3540/3396×31, 1956/1884×29, 1956/924×22
+fourmis par porte : 12:91028
+  12 fourmis  12 cases  P 1032 / 996  diff départ 24 cases 12 fourmis  visitées ≠ 15  R-523
+  12 fourmis  15 cases  P 1008 / 996  diff départ 15 cases 12 fourmis  visitées ≠ 9  R-523
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 22 cases 12 fourmis  visitées ≠ 36  R-523 > décalage -1,-3
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 22 cases 12 fourmis  visitées ≠ 27  R-523 > décalage -1,3
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 18 cases 12 fourmis  visitées ≠ 24  R-523 > décalage -1,-2
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 18 cases 12 fourmis  visitées ≠ 24  R-523 > décalage -1,0
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 18 cases 12 fourmis  visitées ≠ 12  R-523 > décalage -1,1
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 18 cases 12 fourmis  visitées ≠ 15  R-523 > décalage -1,3
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 16 cases 12 fourmis  visitées ≠ 36  R-523 > décalage -1,-3
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 16 cases 12 fourmis  visitées ≠ 36  R-523 > décalage -1,-1
+  12 fourmis  15 cases  P 1764 / 1812  diff départ 16 cases 12 fourmis  visitées ≠ 24  R-523 > décalage -1,0
+  12 fourmis  15 cases  P 1812 / 1764  diff départ 16 cases 12 fourmis  visitées ≠ 27  R-523 > décalage -1,2
+  12 fourmis  15 cases  P 2076 / 2004  diff départ 50 cases 24 fourmis  visitées ≠ 321  R-523
+  12 fourmis  15 cases  P 3252 / 3180  diff départ 18 cases 8 fourmis  visitées ≠ 12  R-523
+  12 fourmis  15 cases  P 3324 / 3180  diff départ 18 cases 8 fourmis  visitées ≠ 18  R-523 > décalage 0,2
+
