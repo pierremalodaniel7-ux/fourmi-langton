@@ -1865,3 +1865,9 @@ retraits) → 90 724 orbites nouvelles, 2 074 530 doublons d'orbite. Aucune port
 Paires dominantes (X0, X1) : 492/924 (89 820), 492/3684, 492/3732 ; les plus simples : 12 fourmis 12 cases P 1032/996, 15 cases P 1008/996.
 CYCLE = périodique pour toujours (réversibilité). Source : calculs/resultats/t2_porte_verif/resume.txt, portes_top20.json.
 Calculs chain8_h (B) et chain8_alea (C) : jamais poussés le 29/11 (pas de FINI, rien lancé).
+
+## R-526 Porte (R-525) branchée sur le pixel qui clignote (R-502) : 597 machines porte + pixel, pixel différent selon le bit — VÉRIFIÉ (30/11)
+Calcul GitHub porte_pixel (315 min, 4 passes, 65 724 paires X0/X1 posées, 28 159 à deux CYCLE et tour hx exact). 597 machines dont
+le pixel diffère selon le bit lu, CYCLE exact aux 2 moteurs (fourmi_r + hx.py) ; 233 « fortes » (pixel immobile pour un des deux bits).
+Toutes à 14 fourmis. Ex. : P 22 764 / 22 260, pixel X0 immobile, X1 clignote (7 420, 0,83). Commande : recherche/regles/s2_horloge/porte_pixel.py.
+Source : calculs/resultats/porte_pixel/resume.txt, porte_pixel_top20.json.
