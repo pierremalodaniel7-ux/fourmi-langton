@@ -1871,3 +1871,37 @@ Calcul GitHub porte_pixel (315 min, 4 passes, 65 724 paires X0/X1 posées, 28 15
 le pixel diffère selon le bit lu, CYCLE exact aux 2 moteurs (fourmi_r + hx.py) ; 233 « fortes » (pixel immobile pour un des deux bits).
 Toutes à 14 fourmis. Ex. : P 22 764 / 22 260, pixel X0 immobile, X1 clignote (7 420, 0,83). Commande : recherche/regles/s2_horloge/porte_pixel.py.
 Source : calculs/resultats/porte_pixel/resume.txt, porte_pixel_top20.json.
+
+## R-800 Fiche du bloc « 1 pas » R2L2 (R-617) : entrées, constants, sorties — VÉRIFIÉ (calcul exact, 30/11)
+ordinateur/interface_pas.py → ordinateur/interface_pas.json (ligne d'univers (r, germe, phase) de chaque vaisseau, instant de porte / de sortie).
+Entrées : 65 littéraux (x 18, y 18, h0 9, c00..c11 et h1 4 chacun), présent ssi le littéral est vrai ; directions r : 0:21, 2:18, 4:9 (classe paire, 48)
+et 1:4, 3:6, 5:7 (classe impaire, 17). Instants de porte 400 → 5 260.
+Constants : 44 puissances internes + 8 puissances de sortie = 52 vaisseaux posés à chaque pas, toujours. Sorties : 8 vaisseaux, TOUS de direction r = 0,
+présents ssi le bit vaut 1 (instants 400 → 10 204).
+Bilan par pas (256 cas, moteur C, 0 cas sale) : 84-85 vaisseaux posés = 84-85 vaisseaux sortants (T0). Rendu : 0 constant au même endroit ; tout repart
+en vaisseaux libres rectilignes (~80 par pas, ≈ 12-15 par direction) : 52 constants « consommés » par pas, à recycler.
+Reboucler sorties → entrées : POSSIBLE EN PRINCIPE, pas directement : (1) diffusion 8 → 65 (jusqu'à 18 copies de x) : chaque copie prend un constant (T0) ;
+(2) 17 littéraux en classe impaire alors que les sorties sont paires : changement de classe interdit à un vaisseau seul (I1, R-331) ⇒ passer par une
+porte de choc avec un constant de classe impaire (NOR : puissance impaire qui passe ssi bit = 0) ; (3) r 0 → 2 ou 4 = virage ±120° : jamais par un
+obstacle fixe (R-330) ni un miroir qui redevient lui-même (R-331), seulement par choc ou relais à 3 états (R-801) ; r 0 → 0 : direct (décalage de voie).
+(4) délais : marge Δ = 384 744 pas entre deux usages (R-617), largement assez pour les détours. Commande : python3 ordinateur/interface_pas.py (6 s).
+
+## R-801 Virages permis pour un déviateur qui redevient lui-même (1 vaisseau entre, 1 sort, sans canon) — DÉMONTRÉ (relecture de R-330, R-331, R-347/T3)
+Invariants : I1 classe de caps (r mod 2) conservée par fourmi-classe ; I2 Q = (cases noires) − Σ⌊cap/2⌋ mod 3, avec Q(r) = 2, 2, 1, 1, 0, 0 pour r = 0..5,
+donc un virage de +120° (r → r+2) fait Q → Q − 1, un virage de −120° fait Q → Q + 1.
+Liste des virages r → r' (machine périodique M, 1 vaisseau entrant, 1 sortant, M revient sur SON orbite après k passages) :
+- r' = r (0°) : permis pour tout k, dès k = 1 ; un obstacle fixe ne fait que ça (décalage de voie, R-330).
+- r' = r ± 1 (±60°), r' = r + 3 (180°) : INTERDITS pour tout k (I1).
+- r' = r ± 2 (±120°) : permis seulement si, sur les k passages du cycle, (nb de +120°) − (nb de −120°) ≡ 0 (mod 3).
+  ⇒ k = 1 impossible ; même virage à chaque passage : k multiple de 3 (k = 3 minimum, la machine passe par 3 orbites M0 → M1 → M2 → M0) ;
+  virages alternés +120° / −120° : k = 2 possible (Q : −1 puis +1).
+Avec des constants (plusieurs vaisseaux entrent/sortent), seule la somme compte : un virage isolé à k = 1 devient possible si un autre vaisseau compense.
+Cibles des calculs A (déviateur.sh) et B (boucle1bit.sh) : ±120°, k = 3 (même virage) ou k = 2 (alterné). Circuit fermé = triangle au moins (T4).
+
+## R-802 Calculs A (déviateur périodique) et B (boucle à 1 bit) lancés sur GitHub, 8 tranches chacun — EN COURS (30/11, ~22 h UTC)
+Code : recherche/regles/s4_boucle/ (blib.py, deviateur.py, boucle1bit.py, fusion.py) ; lancement : calculs/a_lancer/deviateur.sh, boucle1bit.sh.
+Bases : 40 horloges R-500 (6 fourmis), portes R-525 X0/X1 (12), portes+pixel R-526 (14). A : vaisseaux sur une même ligne d'univers, 1 sortant à ±120°
+par passage, reste CYCLE (fourmi_r) + retour hx exact, retour sur l'orbite de M0 quand (nb +120°) − (nb −120°) ≡ 0 mod 3 (k ≤ 6), confirmation système
+complet aux 2 moteurs. Essai local 100 s : 607 sorties uniques à ±120° au 1er passage, 21 au 3e, 0 retour. B : passager au hasard ou « ailier » ;
+essai local 2 min : 0 CYCLE sur 190 000 poses. Résultats : calculs/resultats/deviateur/, boucle1bit/ ; suivi : TABLEAU.md.
+Atelier : calcul.yml accepte « # TRANCHES=N » (jobs parallèles, rassemblement, TABLEAU.md) ; test 2 tranches OK sur GitHub (48 s). Lancement depuis main seulement.

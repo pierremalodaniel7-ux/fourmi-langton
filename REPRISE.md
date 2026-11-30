@@ -5,12 +5,20 @@ calculée pas après pas par des vaisseaux R2L2, affichée sur l'écran 2×2, et
 Acquis (dans main) : portes, fusion R-403, additionneurs, mémoire, horloges, pixel qui clignote (R-502),
 pas complet réutilisable (R-616/617), écran 2×2 et 4×4 (R-707, R-711), écran branché sur 1 pas (R-715).
 
-| # | Objectif ouvert | Branche | Où ça en est | Prochaine action |
-|---|---|---|---|---|
-| 1 | Enchaîner N pas, taille linéaire (8 bits) | claude/t1-deux-pas | greffe = ×4 par pas (R-621) ; copie + routage linéaire pour h0 seul (R-622/623) ; h1'' 2 pas VÉRIFIÉ 256/256 (C) + 16/16 hx (R-624, 28/11) | chain8 (claude/calc-30-11-b, pas de calcul lancé) : chain8.py écrit (h1 = h1_tree2 R-616 ajouté à chainN, départs H et aléa + recuit) ; bug corrigé dans chainN.assign_ok (liste de 19! permutations → mémoire saturée). BLOQUE : une évaluation à 8 bits, N = 2 usages, coûte ≈ 70 s (routes) et avec KR/MAXSOL réduits les routes manquent (score 10^6). RESTE : accélérer route() (cache par géométrie relative ou numpy), puis test PETIT et calculs/a_lancer/chain8.sh |
-| 2 | Deux pas de suite à l'écran | claude/fusion-29-11 | FAIT : R-723 VÉRIFIÉ, 2 pas à l'écran, 256/256 justes et propres (hx + C), 29/11 | — |
-| 3 | Un calcul dans une machine qui tourne seule | claude/lecture-30-11 | porte qui lit un bit VÉRIFIÉE (R-525) : 91 028 portes X0/X1, périodes ≠, 12 fourmis min | brancher la sortie d'une porte (période X0 ≠ X1) sur une 2e porte / un pixel : la machine change d'état selon le bit |
-| 4 | Reboucler le pas (fourmi dans fourmi qui tourne) | — | dépend de 1, 2, 3 | version A : constants qui arrivent de loin en file |
+But précisé 30/11 (Pierre-Malo) : la fourmi RL du tore 2×2 calculée par le bloc « 1 pas » R2L2 (R-617), affichée à l'écran 2×2,
+qui tourne SEULE POUR TOUJOURS (machine entière = CYCLE exact). Pas de canon (T0) ⇒ tous les vaisseaux, bits ET constants, recyclés.
+Version « étalée » : composants séparés et lisibles. Virages permis (R-801) : 0° ou ±120° seulement, ±120° demande 3 passages (ou 2 alternés).
+
+| # | Objectif ouvert | Où ça en est | Prochaine action |
+|---|---|---|---|
+| A | Déviateur ±120° réutilisable | calcul `deviateur` lancé 30/11 ~22 h UTC, 8 tranches (R-802) | lire `calculs/resultats/deviateur/resume.txt` (TABLEAU.md) |
+| B | Boucle à 1 bit (passager qui fait le tour) | calcul `boucle1bit` lancé 30/11, 8 tranches (R-802) | lire `calculs/resultats/boucle1bit/resume.txt` ; si 0 : passager = paire de vaisseaux |
+| C | Fiche du bloc « 1 pas » | FAIT (R-800, ordinateur/interface_pas.json) : 65 entrées (48 paires, 17 impaires), 8 sorties toutes r = 0, 52 constants/pas | — |
+| D | Recycleur de constants | après A + C : ramener les ~80 vaisseaux sortants vers les 52 constants + 65 littéraux | concevoir avec les déviateurs trouvés |
+| E | Assemblage étalé | après A, B, D | — |
+| — | chain8 (8 bits enchaînés) | EN PAUSE 30/11 (un seul bloc rebouclé suffit) | ne pas y toucher |
+
+Acquis récents : porte qui lit un bit (R-525), porte + pixel (R-526, 597 machines), 2 pas à l'écran (R-723).
 
 Calculs longs : `calculs/LISEZMOI.md` (GitHub Actions). Journal : `journal.md` (grep « R-6 », « R-5 », « R-7 »).
 

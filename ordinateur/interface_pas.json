@@ -1,0 +1,1481 @@
+{
+"source": "R-617 (recherche/regles/s3_pas/step_reuse.py, h1R_param_OK.json)",
+"T_pas": 11404,
+"delta_reutilisation": 384744,
+"convention": "ligne d univers (r, gx, gy, ph) à t=0 : germe ship(r,(gx,gy)) de hx.py avancé de ph pas ; vitesse 1 cran / 8 pas",
+"n_entrees_litteraux": 65,
+"litteraux_par_bit": {
+"c00": 4,
+"c10": 4,
+"c01": 4,
+"c11": 4,
+"x": 18,
+"y": 18,
+"h1": 4,
+"h0": 9
+},
+"directions_entrees": {
+"1": 4,
+"2": 18,
+"0": 21,
+"4": 9,
+"5": 7,
+"3": 6
+},
+"directions_constants": {
+"1": 11,
+"5": 11,
+"4": 8,
+"0": 4,
+"3": 6,
+"2": 4
+},
+"directions_sorties": {
+"h0": 0,
+"x": 0,
+"y": 0,
+"c00": 0,
+"c10": 0,
+"c01": 0,
+"c11": 0,
+"h1": 0
+},
+"n_constants": 44,
+"vaisseaux_poses_min_max": [
+84,
+85
+],
+"vaisseaux_apres_pas_min_max": [
+84,
+85
+],
+"cas_sales": 0,
+"sortants_hors_bits_par_direction_moyenne": {
+"sortant_r0": 15.12,
+"sortant_r1": 12.25,
+"sortant_r2": 14.25,
+"sortant_r3": 13.0,
+"sortant_r4": 14.62,
+"sortant_r5": 11.25
+},
+"bilan": "chaque pas consomme les 44 constants + 8 puissances de sortie (52, toujours posés) + les littéraux vrais ; tout ressort en vaisseaux libres (nombre conservé, T0) : bits à 1 sur les 8 lignes de sortie, le reste part en débris rectilignes",
+"entrees": [
+{
+"module": "h0",
+"nom": "h0@h0p0",
+"r": 1,
+"germe_t0": [
+-50,
+-1
+],
+"phase_t0": 2,
+"bit": "h0",
+"negation": false,
+"t_porte": 400
+},
+{
+"module": "x",
+"nom": "~x@xs10",
+"r": 2,
+"germe_t0": [
+-3849,
+3283
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": true,
+"t_porte": 424
+},
+{
+"module": "x",
+"nom": "h0@xs11",
+"r": 0,
+"germe_t0": [
+-3904,
+3403
+],
+"phase_t0": 2,
+"bit": "h0",
+"negation": false,
+"t_porte": 512
+},
+{
+"module": "x",
+"nom": "x@xs20",
+"r": 0,
+"germe_t0": [
+-3849,
+3430
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": false,
+"t_porte": 400
+},
+{
+"module": "x",
+"nom": "~h0@xs21",
+"r": 4,
+"germe_t0": [
+-3730,
+3363
+],
+"phase_t0": 2,
+"bit": "h0",
+"negation": true,
+"t_porte": 528
+},
+{
+"module": "y",
+"nom": "~y@ys10",
+"r": 2,
+"germe_t0": [
+-5017,
+-1863
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": true,
+"t_porte": 424
+},
+{
+"module": "y",
+"nom": "~h0@ys11",
+"r": 0,
+"germe_t0": [
+-5072,
+-1743
+],
+"phase_t0": 2,
+"bit": "h0",
+"negation": true,
+"t_porte": 512
+},
+{
+"module": "y",
+"nom": "y@ys20",
+"r": 0,
+"germe_t0": [
+-5017,
+-1716
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": false,
+"t_porte": 400
+},
+{
+"module": "y",
+"nom": "h0@ys21",
+"r": 4,
+"germe_t0": [
+-4898,
+-1783
+],
+"phase_t0": 2,
+"bit": "h0",
+"negation": false,
+"t_porte": 528
+},
+{
+"module": "c00",
+"nom": "~c00@c00t0",
+"r": 2,
+"germe_t0": [
+-4132,
+2068
+],
+"phase_t0": 6,
+"bit": "c00",
+"negation": true,
+"t_porte": 452
+},
+{
+"module": "c00",
+"nom": "x@c00t1",
+"r": 0,
+"germe_t0": [
+-4191,
+2197
+],
+"phase_t0": 6,
+"bit": "x",
+"negation": false,
+"t_porte": 548
+},
+{
+"module": "c00",
+"nom": "y@c00t2",
+"r": 2,
+"germe_t0": [
+-4108,
+2044
+],
+"phase_t0": 6,
+"bit": "y",
+"negation": false,
+"t_porte": 644
+},
+{
+"module": "c00",
+"nom": "c00@c00u0",
+"r": 0,
+"germe_t0": [
+-4159,
+2239
+],
+"phase_t0": 6,
+"bit": "c00",
+"negation": false,
+"t_porte": 716
+},
+{
+"module": "c00",
+"nom": "x@c00m0",
+"r": 5,
+"germe_t0": [
+-4018,
+2189
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": false,
+"t_porte": 400
+},
+{
+"module": "c00",
+"nom": "y@c00m1",
+"r": 3,
+"germe_t0": [
+-3966,
+2077
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": false,
+"t_porte": 472
+},
+{
+"module": "c10",
+"nom": "~c10@c10t0",
+"r": 2,
+"germe_t0": [
+1301,
+1688
+],
+"phase_t0": 6,
+"bit": "c10",
+"negation": true,
+"t_porte": 452
+},
+{
+"module": "c10",
+"nom": "~x@c10t1",
+"r": 0,
+"germe_t0": [
+1242,
+1817
+],
+"phase_t0": 6,
+"bit": "x",
+"negation": true,
+"t_porte": 548
+},
+{
+"module": "c10",
+"nom": "y@c10t2",
+"r": 2,
+"germe_t0": [
+1325,
+1664
+],
+"phase_t0": 6,
+"bit": "y",
+"negation": false,
+"t_porte": 644
+},
+{
+"module": "c10",
+"nom": "c10@c10u0",
+"r": 0,
+"germe_t0": [
+1274,
+1859
+],
+"phase_t0": 6,
+"bit": "c10",
+"negation": false,
+"t_porte": 716
+},
+{
+"module": "c10",
+"nom": "~x@c10m0",
+"r": 5,
+"germe_t0": [
+1415,
+1809
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": true,
+"t_porte": 400
+},
+{
+"module": "c10",
+"nom": "y@c10m1",
+"r": 3,
+"germe_t0": [
+1467,
+1697
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": false,
+"t_porte": 472
+},
+{
+"module": "c01",
+"nom": "~c01@c01t0",
+"r": 2,
+"germe_t0": [
+4612,
+170
+],
+"phase_t0": 6,
+"bit": "c01",
+"negation": true,
+"t_porte": 452
+},
+{
+"module": "c01",
+"nom": "x@c01t1",
+"r": 0,
+"germe_t0": [
+4553,
+299
+],
+"phase_t0": 6,
+"bit": "x",
+"negation": false,
+"t_porte": 548
+},
+{
+"module": "c01",
+"nom": "~y@c01t2",
+"r": 2,
+"germe_t0": [
+4636,
+146
+],
+"phase_t0": 6,
+"bit": "y",
+"negation": true,
+"t_porte": 644
+},
+{
+"module": "c01",
+"nom": "c01@c01u0",
+"r": 0,
+"germe_t0": [
+4585,
+341
+],
+"phase_t0": 6,
+"bit": "c01",
+"negation": false,
+"t_porte": 716
+},
+{
+"module": "c01",
+"nom": "x@c01m0",
+"r": 5,
+"germe_t0": [
+4726,
+291
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": false,
+"t_porte": 400
+},
+{
+"module": "c01",
+"nom": "~y@c01m1",
+"r": 3,
+"germe_t0": [
+4778,
+179
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": true,
+"t_porte": 472
+},
+{
+"module": "c11",
+"nom": "~c11@c11t0",
+"r": 2,
+"germe_t0": [
+-2624,
+-4512
+],
+"phase_t0": 6,
+"bit": "c11",
+"negation": true,
+"t_porte": 452
+},
+{
+"module": "c11",
+"nom": "~x@c11t1",
+"r": 0,
+"germe_t0": [
+-2683,
+-4383
+],
+"phase_t0": 6,
+"bit": "x",
+"negation": true,
+"t_porte": 548
+},
+{
+"module": "c11",
+"nom": "~y@c11t2",
+"r": 2,
+"germe_t0": [
+-2600,
+-4536
+],
+"phase_t0": 6,
+"bit": "y",
+"negation": true,
+"t_porte": 644
+},
+{
+"module": "c11",
+"nom": "c11@c11u0",
+"r": 0,
+"germe_t0": [
+-2651,
+-4341
+],
+"phase_t0": 6,
+"bit": "c11",
+"negation": false,
+"t_porte": 716
+},
+{
+"module": "c11",
+"nom": "~x@c11m0",
+"r": 5,
+"germe_t0": [
+-2510,
+-4391
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": true,
+"t_porte": 400
+},
+{
+"module": "c11",
+"nom": "~y@c11m1",
+"r": 3,
+"germe_t0": [
+-2458,
+-4503
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": true,
+"t_porte": 472
+},
+{
+"module": "h1",
+"nom": "x@n000",
+"r": 4,
+"germe_t0": [
+2804,
+5004
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": false,
+"t_porte": 616
+},
+{
+"module": "h1",
+"nom": "y@n001",
+"r": 2,
+"germe_t0": [
+2668,
+4925
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": false,
+"t_porte": 1080
+},
+{
+"module": "h1",
+"nom": "~c00@n002",
+"r": 4,
+"germe_t0": [
+2804,
+5120
+],
+"phase_t0": 2,
+"bit": "c00",
+"negation": true,
+"t_porte": 1544
+},
+{
+"module": "h1",
+"nom": "~x@n100",
+"r": 2,
+"germe_t0": [
+2532,
+4924
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": true,
+"t_porte": 1232
+},
+{
+"module": "h1",
+"nom": "y@n101",
+"r": 0,
+"germe_t0": [
+2376,
+5284
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": false,
+"t_porte": 1624
+},
+{
+"module": "h1",
+"nom": "~c10@n102",
+"r": 2,
+"germe_t0": [
+2630,
+4826
+],
+"phase_t0": 2,
+"bit": "c10",
+"negation": true,
+"t_porte": 2016
+},
+{
+"module": "h1",
+"nom": "x@n010",
+"r": 0,
+"germe_t0": [
+3003,
+4672
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": false,
+"t_porte": 400
+},
+{
+"module": "h1",
+"nom": "~y@n011",
+"r": 4,
+"germe_t0": [
+3165,
+4562
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": true,
+"t_porte": 872
+},
+{
+"module": "h1",
+"nom": "~c01@n012",
+"r": 0,
+"germe_t0": [
+2885,
+4672
+],
+"phase_t0": 2,
+"bit": "c01",
+"negation": true,
+"t_porte": 1344
+},
+{
+"module": "h1",
+"nom": "~x@n110",
+"r": 2,
+"germe_t0": [
+2858,
+3949
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": true,
+"t_porte": 2416
+},
+{
+"module": "h1",
+"nom": "~y@n111",
+"r": 0,
+"germe_t0": [
+2554,
+4606
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": true,
+"t_porte": 2816
+},
+{
+"module": "h1",
+"nom": "~c11@n112",
+"r": 2,
+"germe_t0": [
+2958,
+3849
+],
+"phase_t0": 2,
+"bit": "c11",
+"negation": true,
+"t_porte": 3216
+},
+{
+"module": "h1",
+"nom": "~h1@k10",
+"r": 1,
+"germe_t0": [
+2501,
+4536
+],
+"phase_t0": 6,
+"bit": "h1",
+"negation": true,
+"t_porte": 1516
+},
+{
+"module": "h1",
+"nom": "~h0@k11",
+"r": 5,
+"germe_t0": [
+2745,
+4728
+],
+"phase_t0": 6,
+"bit": "h0",
+"negation": true,
+"t_porte": 1940
+},
+{
+"module": "h1",
+"nom": "h1@k20",
+"r": 5,
+"germe_t0": [
+3314,
+4474
+],
+"phase_t0": 6,
+"bit": "h1",
+"negation": false,
+"t_porte": 2196
+},
+{
+"module": "h1",
+"nom": "h0@k21",
+"r": 3,
+"germe_t0": [
+3591,
+3910
+],
+"phase_t0": 6,
+"bit": "h0",
+"negation": false,
+"t_porte": 2284
+},
+{
+"module": "h1",
+"nom": "x@p000",
+"r": 2,
+"germe_t0": [
+3231,
+4137
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": false,
+"t_porte": 2672
+},
+{
+"module": "h1",
+"nom": "y@p001",
+"r": 0,
+"germe_t0": [
+2895,
+4854
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": false,
+"t_porte": 3040
+},
+{
+"module": "h1",
+"nom": "c00@p002",
+"r": 2,
+"germe_t0": [
+3323,
+4045
+],
+"phase_t0": 2,
+"bit": "c00",
+"negation": false,
+"t_porte": 3408
+},
+{
+"module": "h1",
+"nom": "~x@p100",
+"r": 0,
+"germe_t0": [
+3218,
+4979
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": true,
+"t_porte": 1336
+},
+{
+"module": "h1",
+"nom": "y@p101",
+"r": 4,
+"germe_t0": [
+3606,
+4760
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": false,
+"t_porte": 1744
+},
+{
+"module": "h1",
+"nom": "c10@p102",
+"r": 0,
+"germe_t0": [
+3116,
+4979
+],
+"phase_t0": 2,
+"bit": "c10",
+"negation": false,
+"t_porte": 2152
+},
+{
+"module": "h1",
+"nom": "x@p010",
+"r": 4,
+"germe_t0": [
+3276,
+4535
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": false,
+"t_porte": 2704
+},
+{
+"module": "h1",
+"nom": "~y@p011",
+"r": 2,
+"germe_t0": [
+2888,
+4195
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": true,
+"t_porte": 3096
+},
+{
+"module": "h1",
+"nom": "c01@p012",
+"r": 4,
+"germe_t0": [
+3276,
+4633
+],
+"phase_t0": 2,
+"bit": "c01",
+"negation": false,
+"t_porte": 3488
+},
+{
+"module": "h1",
+"nom": "~x@p110",
+"r": 0,
+"germe_t0": [
+2449,
+5149
+],
+"phase_t0": 2,
+"bit": "x",
+"negation": true,
+"t_porte": 3200
+},
+{
+"module": "h1",
+"nom": "~y@p111",
+"r": 4,
+"germe_t0": [
+3281,
+4719
+],
+"phase_t0": 2,
+"bit": "y",
+"negation": true,
+"t_porte": 3432
+},
+{
+"module": "h1",
+"nom": "c11@p112",
+"r": 0,
+"germe_t0": [
+2391,
+5149
+],
+"phase_t0": 2,
+"bit": "c11",
+"negation": false,
+"t_porte": 3664
+},
+{
+"module": "h1",
+"nom": "~h1@g10",
+"r": 1,
+"germe_t0": [
+2637,
+4663
+],
+"phase_t0": 6,
+"bit": "h1",
+"negation": true,
+"t_porte": 5156
+},
+{
+"module": "h1",
+"nom": "h0@g11",
+"r": 5,
+"germe_t0": [
+3296,
+5310
+],
+"phase_t0": 6,
+"bit": "h0",
+"negation": false,
+"t_porte": 5260
+},
+{
+"module": "h1",
+"nom": "h1@g20",
+"r": 3,
+"germe_t0": [
+3960,
+3808
+],
+"phase_t0": 6,
+"bit": "h1",
+"negation": false,
+"t_porte": 4916
+},
+{
+"module": "h1",
+"nom": "~h0@g21",
+"r": 1,
+"germe_t0": [
+2687,
+4464
+],
+"phase_t0": 6,
+"bit": "h0",
+"negation": true,
+"t_porte": 5236
+}
+],
+"constants": [
+{
+"module": "x",
+"nom": "xs1",
+"r": 1,
+"germe_t0": [
+-3904,
+3337
+],
+"phase_t0": 6
+},
+{
+"module": "x",
+"nom": "xs2",
+"r": 5,
+"germe_t0": [
+-3798,
+3431
+],
+"phase_t0": 6
+},
+{
+"module": "y",
+"nom": "ys1",
+"r": 1,
+"germe_t0": [
+-5072,
+-1809
+],
+"phase_t0": 6
+},
+{
+"module": "y",
+"nom": "ys2",
+"r": 5,
+"germe_t0": [
+-4966,
+-1715
+],
+"phase_t0": 6
+},
+{
+"module": "c00",
+"nom": "c00t",
+"r": 1,
+"germe_t0": [
+-4190,
+2126
+],
+"phase_t0": 2
+},
+{
+"module": "c00",
+"nom": "c00u",
+"r": 5,
+"germe_t0": [
+-4068,
+2239
+],
+"phase_t0": 2
+},
+{
+"module": "c00",
+"nom": "c00m",
+"r": 4,
+"germe_t0": [
+-3966,
+2138
+],
+"phase_t0": 6
+},
+{
+"module": "c10",
+"nom": "c10t",
+"r": 1,
+"germe_t0": [
+1243,
+1746
+],
+"phase_t0": 2
+},
+{
+"module": "c10",
+"nom": "c10u",
+"r": 5,
+"germe_t0": [
+1365,
+1859
+],
+"phase_t0": 2
+},
+{
+"module": "c10",
+"nom": "c10m",
+"r": 4,
+"germe_t0": [
+1467,
+1758
+],
+"phase_t0": 6
+},
+{
+"module": "c01",
+"nom": "c01t",
+"r": 1,
+"germe_t0": [
+4554,
+228
+],
+"phase_t0": 2
+},
+{
+"module": "c01",
+"nom": "c01u",
+"r": 5,
+"germe_t0": [
+4676,
+341
+],
+"phase_t0": 2
+},
+{
+"module": "c01",
+"nom": "c01m",
+"r": 4,
+"germe_t0": [
+4778,
+240
+],
+"phase_t0": 6
+},
+{
+"module": "c11",
+"nom": "c11t",
+"r": 1,
+"germe_t0": [
+-2682,
+-4454
+],
+"phase_t0": 2
+},
+{
+"module": "c11",
+"nom": "c11u",
+"r": 5,
+"germe_t0": [
+-2560,
+-4341
+],
+"phase_t0": 2
+},
+{
+"module": "c11",
+"nom": "c11m",
+"r": 4,
+"germe_t0": [
+-2458,
+-4442
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "A",
+"r": 1,
+"germe_t0": [
+1840,
+4574
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "Nc",
+"r": 4,
+"germe_t0": [
+3633,
+4575
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "Ncx",
+"r": 5,
+"germe_t0": [
+2854,
+5354
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "NcX",
+"r": 0,
+"germe_t0": [
+2376,
+5353
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "n00",
+"r": 3,
+"germe_t0": [
+2805,
+4925
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "n10",
+"r": 1,
+"germe_t0": [
+2376,
+5079
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "Ncy",
+"r": 3,
+"germe_t0": [
+3634,
+3752
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "NcY",
+"r": 2,
+"germe_t0": [
+3055,
+3752
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "n01",
+"r": 5,
+"germe_t0": [
+3054,
+4673
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "n11",
+"r": 1,
+"germe_t0": [
+2554,
+4252
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "Ng",
+"r": 2,
+"germe_t0": [
+2777,
+3638
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "W",
+"r": 3,
+"germe_t0": [
+3591,
+3638
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "k1",
+"r": 0,
+"germe_t0": [
+2501,
+4727
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "k2",
+"r": 4,
+"germe_t0": [
+3590,
+4198
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "B",
+"r": 5,
+"germe_t0": [
+3117,
+5800
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "Pc",
+"r": 2,
+"germe_t0": [
+3118,
+3776
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "Pcx",
+"r": 3,
+"germe_t0": [
+3894,
+3776
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "PcX",
+"r": 4,
+"germe_t0": [
+3893,
+4473
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "p00",
+"r": 1,
+"germe_t0": [
+2895,
+4472
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "p10",
+"r": 5,
+"germe_t0": [
+3386,
+4980
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "Pcy",
+"r": 1,
+"germe_t0": [
+2322,
+4571
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "PcY",
+"r": 0,
+"germe_t0": [
+2322,
+5149
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "p01",
+"r": 3,
+"germe_t0": [
+3277,
+4195
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "p11",
+"r": 5,
+"germe_t0": [
+2850,
+5150
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "Pg",
+"r": 4,
+"germe_t0": [
+4138,
+4779
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "W2",
+"r": 3,
+"germe_t0": [
+4139,
+3808
+],
+"phase_t0": 6
+},
+{
+"module": "h1",
+"nom": "g1",
+"r": 0,
+"germe_t0": [
+2637,
+5309
+],
+"phase_t0": 2
+},
+{
+"module": "h1",
+"nom": "g2",
+"r": 2,
+"germe_t0": [
+3344,
+3808
+],
+"phase_t0": 2
+}
+],
+"sorties": [
+{
+"module": "h0",
+"nom": "h0p",
+"r": 0,
+"germe_t0": [
+-51,
+51
+],
+"phase_t0": 6,
+"t_sortie": 400,
+"germe_t_sortie": [
+-1,
+1
+],
+"phase_t_sortie": 6
+},
+{
+"module": "x",
+"nom": "xp",
+"r": 0,
+"germe_t0": [
+-3904,
+3430
+],
+"phase_t0": 2,
+"t_sortie": 836,
+"germe_t_sortie": [
+-3800,
+3326
+],
+"phase_t_sortie": 6
+},
+{
+"module": "y",
+"nom": "yp",
+"r": 0,
+"germe_t0": [
+-5072,
+-1716
+],
+"phase_t0": 2,
+"t_sortie": 836,
+"germe_t_sortie": [
+-4968,
+-1820
+],
+"phase_t_sortie": 6
+},
+{
+"module": "c00",
+"nom": "c00p",
+"r": 0,
+"germe_t0": [
+-4191,
+2239
+],
+"phase_t0": 6,
+"t_sortie": 968,
+"germe_t_sortie": [
+-4070,
+2118
+],
+"phase_t_sortie": 6
+},
+{
+"module": "c10",
+"nom": "c10p",
+"r": 0,
+"germe_t0": [
+1242,
+1859
+],
+"phase_t0": 6,
+"t_sortie": 968,
+"germe_t_sortie": [
+1363,
+1738
+],
+"phase_t_sortie": 6
+},
+{
+"module": "c01",
+"nom": "c01p",
+"r": 0,
+"germe_t0": [
+4553,
+341
+],
+"phase_t0": 6,
+"t_sortie": 968,
+"germe_t_sortie": [
+4674,
+220
+],
+"phase_t_sortie": 6
+},
+{
+"module": "c11",
+"nom": "c11p",
+"r": 0,
+"germe_t0": [
+-2683,
+-4341
+],
+"phase_t0": 6,
+"t_sortie": 968,
+"germe_t_sortie": [
+-2562,
+-4462
+],
+"phase_t_sortie": 6
+},
+{
+"module": "h1",
+"nom": "h1p",
+"r": 0,
+"germe_t0": [
+1840,
+5799
+],
+"phase_t0": 2,
+"t_sortie": 10204,
+"germe_t_sortie": [
+3115,
+4524
+],
+"phase_t_sortie": 6
+}
+]
+}

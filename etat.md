@@ -1,4 +1,4 @@
-# État du projet (mis à jour le 26-11-2026)
+# État du projet (mis à jour le 30-11-2026)
 
 ## Démontré
 - R-03 périodes de cycle ≡ 0 mod 4 (toute règle L/R, tout nombre de fourmis).
@@ -53,3 +53,4 @@ RL à plusieurs fourmis : seulement les pentes 0, 1, 5/3 ? ; ordinateur R2L2 : a
 Rail 0,0,H ; 2,6,H ; 8,6,D (R-13 vs R-18) ; LLRRRL autoroute 896 (bord de grille ?).
 
 ## Pistes : voir `pistes.md`. Journal complet : `journal.md` (chercher par grep).
+- 30/11 : but = petite fourmi RL 2×2 calculée par le bloc « 1 pas » R2L2, rebouclée, CYCLE exact ; fiche du bloc R-800, virages permis R-801 ; calculs A (déviateur) et B (boucle 1 bit) lancés en 8 tranches (TABLEAU.md) ; chain8 en pause.
