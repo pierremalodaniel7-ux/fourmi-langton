@@ -60,8 +60,9 @@ class Design:
     def assign_ok(self, v, ports, tg):
         """affectation demandes -> ports pour laquelle chaque demande a au moins une route (polarités assorties d'abord)"""
         a0 = self.assign(v, ports, tg)
-        order = [a0] + [list(p) for p in itertools.permutations(range(len(ports)), len(tg)) if list(p) != a0]
-        for asg in order[:200]:
+        # (30/11) générateur borné : la liste complète des permutations (19! pour x à 8 bits) bloquait et saturait la mémoire
+        order = itertools.chain([a0], (list(p) for p in itertools.permutations(range(len(ports)), len(tg)) if list(p) != a0))
+        for asg in itertools.islice(order, 200):
             if all(self.candidates(v, j, ports[pi], t) for j, (t, pi) in enumerate(zip(tg, asg))): return asg
         return None
     def candidates(self, v, j, port, tgt, maxn=40):
