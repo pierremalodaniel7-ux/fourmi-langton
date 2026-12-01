@@ -4,8 +4,8 @@ Heures en UTC. Détails : `calculs/resultats/NOM/resume.txt`.
 
 | calcul | lancé | état | durée | tranches | 1re ligne de resume.txt |
 |---|---|---|---|---|---|
-| deviateur | 30/11 22:12 | en cours | — | 8 |  |
-| boucle1bit | 30/11 22:12 | en cours | — | 8 |  |
+| deviateur | 30/11 22:12 | fini | 5 h 05 | 8 | VERDICT : RIEN — déviateurs ±120° réutilisables (retour sur l'orbite de M0 après k passages, 2 moteurs) : 0 (8 tranches lues) |
+| boucle1bit | 30/11 22:12 | fini | 5 h 05 | 8 | VERDICT : RIEN — boucles à 1 bit (M et M+passager CYCLE, 2 moteurs, passager qui voyage et revient) : 0 (8 tranches lues) |
 | test_tranches | 30/11 21:58 | fini | 0 h 00 | 2 | TEST TRANCHES : 2/2 tranches OK |
 | porte_pixel | 29/11 13:03 | fini | 5 h 15 | 1 | VERDICT : OK — machines porte + pixel, CYCLE exact aux 2 moteurs, pixel ≠ selon le bit : 597 (dont 233 « fortes » : pixel immobile pour un b |
 | t2_porte_verif | 29/11 02:00 | fini | 5 h 03 | 1 | VERDICT : OK — portes X0/X1 distinctes vérifiées (fourmi_r CYCLE + tour hx exact, périodes ≠) : 91028 / 1019 candidats ; min fourmis 12 ; 29 |

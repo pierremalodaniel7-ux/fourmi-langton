@@ -1,0 +1,4 @@
+VERDICT : RIEN — déviateurs ±120° réutilisables (retour sur l'orbite de M0 après k passages, 2 moteurs) : 0 (8 tranches lues)
+compteurs : paires 522 poses 49534704 un_sortant_120 625575 reste_cycle 622487 passe2 102878 passe3 484450 retour_orbite 0 confirmes 0
+par virages : 
+les 20 plus simples (moins de fourmis) :

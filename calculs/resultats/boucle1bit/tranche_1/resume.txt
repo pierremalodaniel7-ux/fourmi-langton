@@ -1,0 +1,2 @@
+VERDICT : RIEN — boucles à 1 bit (M et M+passager CYCLE, 2 moteurs, passager qui voyage et revient) : 0 ; tranche 1/8 ; 18300 s
+compteurs : poses 37514877 cycle 0 deux_moteurs 0 voyage 0 retour_meme_point 0

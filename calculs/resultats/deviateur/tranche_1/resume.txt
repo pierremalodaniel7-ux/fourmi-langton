@@ -1,0 +1,3 @@
+VERDICT : RIEN — déviateurs confirmés (2 moteurs, retour sur l orbite de M0) : 0 ; tranche 1/8 ; 18300 s
+compteurs : paires 66 poses 7001508 un_sortant_120 41150 reste_cycle 41096 passe2 15156 passe3 21582 retour_orbite 0 confirmes 0
+par virage (r -> virages) : 
