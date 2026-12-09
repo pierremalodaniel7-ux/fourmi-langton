@@ -30,11 +30,13 @@ Les déposer dans le Drive « Fourmi de Langton — recherche (Pierre-Malo) » :
 Aussi dans le dépôt : `resultats/` + journal.md + etat.md + connus.txt, puis commit et push. S'il n'y a aucune
 trouvaille, faire quand même le rapport (et le dire) ; bestiaire et germes vides ne sont pas déposés.
 
-## Calculs longs : sur GitHub, pas dans la session (27/11)
-Le forfait Claude se paie en texte, pas en temps de calcul. Tout balayage de plus de ~10 min se lance sur
-GitHub Actions : écrire `calculs/a_lancer/NOM.sh` (résumé court dans `$OUT/resume.txt`), commit, push ;
-il tourne seul (4 cœurs, ≤ 6 h) et ses résultats reviennent dans `calculs/resultats/NOM/`. Mode d'emploi :
-`calculs/LISEZMOI.md`. Ne pas attendre activement : avancer sur autre chose ou finir la session.
+## Calculs longs : sur le PC de Pierre-Malo, JAMAIS sur GitHub (09/12)
+Compte GitHub suspendu du 02/12 au 09/12 pour usage abusif de GitHub Actions (calculs du 28/11 au 01/12).
+INTERDIT : GitHub Actions, Codespaces ou tout service gratuit pour calculer ; ne jamais créer de fichier
+dans `.github/workflows/`. GitHub sert seulement à stocker code et résultats.
+Tout balayage de plus de ~10 min : écrire `calculs/a_lancer/NOM.sh` (résumé court dans `$OUT/resume.txt`),
+puis demander à Pierre-Malo de double-cliquer `LANCER-CALCULS.bat` sur son PC (WSL). Mode d'emploi :
+`calculs/LISEZMOI.md`. Ne pas attendre activement.
 
 ## Reprise rapide (27/11)
 `REPRISE.md` = une page : objectifs ouverts, où ça en est, prochaine action, fichiers utiles.
